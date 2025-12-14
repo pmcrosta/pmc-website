@@ -11,3 +11,7 @@ Professionally, I spent the first half of my career working in education and rel
 As I have been following the current Fair Haven district budget situation, and thinking about the long-term investments that my family and I are making in the community, it seemed like a natural next step to get more involved and to contribute a data-driven, outcome-oriented voice to these important issues facing our community and schools. My schooling, research, and work experience have given me the tools needed to meet this opportunity head on, and I am excited to get started.
 
 For more info, check out my [resume](files/crosta_resume_2025.pdf) or [Google Scholar](https://scholar.google.com/citations?user=M1or3F8AAAAJ&hl=en) profile.
+
+::: callout-note
+You can find the old campaign home page [here](oldhome.qmd).
+:::
