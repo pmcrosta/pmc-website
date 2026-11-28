@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - CNAME
+    - .nojekyll
+    - .well-known/appspecific/com.tesla.3p.public-key.pem
   render:
     - "*.qmd"
     - "*.md"
